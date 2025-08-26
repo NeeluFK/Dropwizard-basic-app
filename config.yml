@@ -1,0 +1,12 @@
+# The server block configures the HTTP server for your application and admin endpoints.
+server:
+  applicationConnectors:
+    - type: http
+      port: 8080 # The main API port
+  adminConnectors:
+    - type: http
+      port: 8081 # The administration port for metrics and health checks
+
+# This is a custom property for your application.
+# It tells your application where to find the CSV file.
+csvFilePath: 'src/main/resources/sellers.csv'
